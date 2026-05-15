@@ -1,0 +1,96 @@
+.container1 {
+  display: flex;
+  justify-content: space-between;
+}
+.icons {
+  font-size: 30px;
+}
+.saveBtn {
+  border: none;
+  size: 20;
+  border-radius: 8px;
+  text-align: center;
+  justify-content: center;
+  padding: 8px 10px 8px 10px;
+  cursor: pointer;
+}
+.saveBtn:hover {
+  background-color: darkgray;
+}
+.container2 {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-top: 18px;
+}
+.company {
+  font-weight: 800;
+}
+.daysAgo {
+  font-size: medium;
+  color: gray;
+}
+.container3 {
+  margin-top: 18px;
+}
+.designation {
+  font-weight: bolder;
+  font-size: x-large;
+}
+.container4 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.btn1,
+.btn2 {
+  border-radius: 5px;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+.btn2:hover {
+  background-color: darkslategray;
+  font-weight: bold;
+  color: white;
+}
+.btn1:hover {
+  background-color: darkslategray;
+  font-weight: bold;
+  color: white;
+}
+.container5 {
+  margin-top: 80px;
+}
+.container6 {
+  display: flex;
+  justify-content: space-between;
+}
+.container6-a {
+  margin-top: 15px;
+  gap: 15px;
+}
+.salary {
+  font-weight: bold;
+}
+.location {
+  color: gray;
+  font-size: smaller;
+}
+.container6-b {
+  margin-top: 18px;
+}
+.applyBtn {
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.applyBtn:hover {
+  background-color: cadetblue;
+  font-weight: bold;
+}
